@@ -16,6 +16,16 @@ sh install.sh
 
 تركيب يدوي لمشروع واحد: انسخ فولدر `skills/` إلى `.opencode/skills/` جوه المشروع و `AGENTS.md` لجذر المشروع.
 
+## التحديث
+
+لتحديث الـ skills لآخر نسخة، اسحب التغييرات وشغّل التركيب تاني. الـ `AGENTS.md` القديم بيتحفظ في `AGENTS.md.bak`.
+
+```sh
+cd opencode-pro-skills
+git pull
+sh install.sh
+```
+
 ## الـ skills
 
 | Skill | تستخدمه إمتى |
