@@ -26,6 +26,22 @@ git pull
 sh install.sh
 ```
 
+## الإزالة أو الرجوع لنسخة قديمة
+
+لو عايز تشيل الحزمة من التركيب العام، امسح فولدرات الـ skills اللي جاية من الحزمة بس (مش الفولدر كله، عشان متشيلش skills بتاعتك)، وارجّع `AGENTS.md` من النسخة الاحتياطية:
+
+```sh
+cd ~/.config/opencode/skills
+rm -rf plan-before-build ship-workflow flutter-apk-github-actions flutter-arabic-rtl \
+       cloudflare-workers telegram-bot-workers supabase-rls security-no-secrets \
+       free-hosting-picker github-repo-setup debug-and-review app-product-polish
+mv ~/.config/opencode/AGENTS.md.bak ~/.config/opencode/AGENTS.md
+```
+
+`install.sh` بيحفظ الـ `AGENTS.md` القديم في `AGENTS.md.bak` قبل ما يستبدله، فالسطر الأخير بيرجّع نسختك. لو مفيش `.bak`، امسح الملف الجديد بس.
+
+ولمشروع واحد: امسح `.opencode/skills` من جذر المشروع، وارجّع `AGENTS.md` بتاعك لو كان موجود.
+
 ## الـ skills
 
 | Skill | تستخدمه إمتى |
