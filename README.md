@@ -1,7 +1,7 @@
 # opencode-pro-skills
 
 حزمة skills احترافية + طريقة شغل لـ [opencode](https://opencode.ai)، بنفس صيغة `SKILL.md` اللي بتتستخدم في Claude Code.
-A pack of 12 skills and a working method (AGENTS.md) for opencode, tuned for Flutter/APK, Cloudflare Workers, Telegram bots, Supabase, Arabic RTL and free hosting.
+A pack of 13 skills and a working method (AGENTS.md) for opencode, tuned for Flutter/APK, Cloudflare Workers, Telegram bots, Supabase, Arabic RTL and free hosting.
 
 ## التركيب على الموبايل (Termux)
 
@@ -34,7 +34,8 @@ sh install.sh
 cd ~/.config/opencode/skills
 rm -rf plan-before-build ship-workflow flutter-apk-github-actions flutter-arabic-rtl \
        cloudflare-workers telegram-bot-workers supabase-rls security-no-secrets \
-       free-hosting-picker github-repo-setup debug-and-review app-product-polish
+       free-hosting-picker github-repo-setup debug-and-review app-product-polish \
+       security-hardening-audit
 mv ~/.config/opencode/AGENTS.md.bak ~/.config/opencode/AGENTS.md
 ```
 
@@ -58,6 +59,7 @@ mv ~/.config/opencode/AGENTS.md.bak ~/.config/opencode/AGENTS.md
 | github-repo-setup | إنشاء ريبو احترافي |
 | debug-and-review | تصحيح الأخطاء والمراجعة |
 | app-product-polish | تحويل النموذج لمنتج |
+| security-hardening-audit | مراجعة أمان 12 خطوة على مشروع موجود قبل الإطلاق |
 
 ## كيف opencode بيلاقيها
 
