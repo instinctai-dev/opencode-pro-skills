@@ -7,6 +7,15 @@ description: Use when something is broken and the cause is not obvious - a bug t
 
 A fix you cannot explain is a coincidence that will come back. The output of this skill is one sentence: "X happens because Y, and this experiment shows it."
 
+## Reproduce before you diagnose
+
+No diagnosis from reading alone, and no fix from a pattern you recognise. Run it.
+
+- Get the failure to happen, with the real input, on the real version, in the real environment. Then shrink it until the reproduction is ten lines.
+- Read the code that actually runs, not the code you assume runs: check the import path, the built output, the deployed commit, the installed version. Half of "impossible" bugs are a different file executing than the one you have open.
+- If it does not reproduce, that is the finding, and it is a real one: it is a race, an environment difference or a report that is wrong. Say which, and say what you tried. Do not close it as "cannot reproduce" and move on.
+- A theory that has never been run is a guess. Name it as a guess until an experiment settles it.
+
 ## 1. Reproduce exactly
 
 Get the command, the input, the environment and the version. Write them in the issue before you read any code.
