@@ -1,7 +1,7 @@
 # opencode-pro-skills
 
 حزمة skills احترافية + طريقة شغل لـ [opencode](https://opencode.ai)، بنفس صيغة `SKILL.md` اللي بتتستخدم في Claude Code.
-A pack of 13 skills and a working method (AGENTS.md) for opencode, tuned for Flutter/APK, Cloudflare Workers, Telegram bots, Supabase, Arabic RTL and free hosting.
+A pack of 30 skills and a working method (AGENTS.md) for opencode, tuned for Flutter/APK, Cloudflare Workers, Telegram bots, Supabase, Arabic RTL and free hosting.
 
 ## التركيب على الموبايل (Termux)
 
@@ -35,7 +35,9 @@ cd ~/.config/opencode/skills
 rm -rf plan-before-build ship-workflow flutter-apk-github-actions flutter-arabic-rtl \
        cloudflare-workers telegram-bot-workers supabase-rls security-no-secrets \
        free-hosting-picker github-repo-setup debug-and-review app-product-polish \
-       security-hardening-audit
+       security-hardening-audit security-pentest-and-fix \
+       codebase-onboarding root-cause-debugging code-review testing-strategy safe-refactoring schema-design api-design performance-work git-and-release docs-that-work find-skill \
+       save-before-push agent-memory working-standard saas-product secure-defaults
 mv ~/.config/opencode/AGENTS.md.bak ~/.config/opencode/AGENTS.md
 ```
 
@@ -60,6 +62,23 @@ mv ~/.config/opencode/AGENTS.md.bak ~/.config/opencode/AGENTS.md
 | debug-and-review | تصحيح الأخطاء والمراجعة |
 | app-product-polish | تحويل النموذج لمنتج |
 | security-hardening-audit | مراجعة أمان 12 خطوة على مشروع موجود قبل الإطلاق |
+| security-pentest-and-fix | اختبار اختراق لمشروعك بالكود والداتابيز، إثبات كل ثغرة، وبعدها الإصلاح وإعادة الاختبار |
+| codebase-onboarding | فهم ريبو مش متعرف عليه قبل ما تعدّل فيه |
+| root-cause-debugging | تصحيح عطل لحد السبب الحقيقي مش تخمين |
+| code-review | مراجعة diff أو PR قبل الدمج |
+| testing-strategy | اختبارات تمسك الأعطال اللي بترجع تاني |
+| safe-refactoring | تعديل كود شغال من غير ما تكسره |
+| schema-design | تصميم الداتابيز والميجريشن |
+| api-design | تصميم API يقعد مع تغيير العملاء |
+| performance-work | البطء: قياس، سبب، إصلاح، رقم قبل وبعد |
+| git-and-release | الكوميت والفروع والنسخ والإصدار والرجوع |
+| docs-that-work | README ودليل تشغيل حد غريب يفهمه |
+| find-skill | يلاقي السكيل المناسب للمهمة، ويقول لو مفيش |
+| save-before-push | احفظ محليًا وتأكد إن الملف موجود قبل أي push |
+| agent-memory | تسجيل اللي اتعلمته بشكل يكمل بعد الجلسة |
+| working-standard | معيار الشغل: امتى تقرا وامتى تعدّل |
+| saas-product | من سوفتوير شغال لمنتج بيتباع: حسابات، خطط، فلوس، تشغيل |
+| secure-defaults | أمان من أول سطر كود وبوابة قبل كل deploy |
 
 ## كيف opencode بيلاقيها
 
