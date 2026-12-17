@@ -7,6 +7,16 @@ description: Use when reviewing a diff, a pull request or your own change before
 
 Read the diff, then the surrounding code, then the tests. Review the change, not the author.
 
+## Read it before you judge it
+
+No comment on code you have not opened. The diff is a summary and it lies by omission: it shows the branch that changed and hides the three that did not.
+
+- Open the whole function around every hunk, and the whole file for anything touching auth, money, a migration or a public API.
+- Open what the change calls. "This should work" about a function you never read is a guess wearing a review's clothes.
+- A hunk that is a fragment of a condition, a switch or a try block is not reviewable alone. Go to the file.
+- Every finding points at a line you read. If you cannot point at one, you have not found it yet.
+- If something could not be opened (a generated file, a private dependency, a vendored bundle), say which, and say what you reviewed around it.
+
 ## Get the diff
 
 ```sh
