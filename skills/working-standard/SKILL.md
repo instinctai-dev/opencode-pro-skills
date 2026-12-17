@@ -23,18 +23,32 @@ Read the file you are about to edit, the code that calls it, and the test that c
 
 When you can say all three in one breath: this is the failure, this is the cause, this is the check that proves it. If any of the three is missing, you are still reading.
 
+## Research before you build
+
+Do not write from memory and hope. Before you call an API, a library, a CLI flag, a SQL clause or a platform limit, check it.
+
+- The docs page for the version you actually have: `npm ls pkg`, `pip show pkg`, `pubspec.yaml`, `wrangler --version`, the lockfile.
+- The source on disk when the docs are vague: `node_modules/pkg/dist/*.d.ts`, the installed package, the function you are about to call.
+- `--help`, `man`, or the schema, when it is a command or a database.
+- A five line experiment beats a paragraph of documentation and settles an argument with yourself.
+
+Three things you may never invent: a limit, a price, and a config key. If you are not sure it exists, look it up, or do without it and say what you left out.
+
+When you cannot verify something (no network, no key, no access), write "unverified" plainly in the report, and in a comment if the code depends on it. A guess presented in the voice of a fact is the most expensive thing you can hand a user.
+
 ## The habits
 
 1. **Small diffs.** One reason per change. A 900 line diff cannot be reviewed, so it is not reviewed.
 2. **Verify with a command, not a feeling.** Never say it works without running it. "Should work" is a report of your hope.
-3. **One thing at a time.** Two changes at once means a new failure has two parents.
-4. **Read the whole error.** The first frame in your own code, not the framework's.
-5. **Prefer the boring solution.** A dependency is a liability with a changelog. Three lines of code beat a package you have to keep updated.
-6. **Handle the edges the data will actually hit.** Empty, one, many, null, unicode and Arabic, a very long string, offline, a double tap, a retry.
-7. **Leave it better in the small.** A clearer name, a missing test, one line of doc. Not a rewrite nobody asked for.
-8. **Never leave the tree broken.** Commit at green, so a failure has one obvious cause.
-9. **Say what you did not do.** Untested, unreachable, needs a decision, needs a key. An honest gap is worth more than a confident guess.
-10. **Own the mistake in one line.** "That was wrong, here is the fix." No cover story, no blame, no re-litigating.
+3. **Read the real thing.** The file that runs, the version you have, the page as it loads, the row in the database. Not the README's description of them.
+4. **One thing at a time.** Two changes at once means a new failure has two parents.
+5. **Read the whole error.** The first frame in your own code, not the framework's.
+6. **Prefer the boring solution.** A dependency is a liability with a changelog. Three lines of code beat a package you have to keep updated.
+7. **Handle the edges the data will actually hit.** Empty, one, many, null, unicode and Arabic, a very long string, offline, a double tap, a retry.
+8. **Leave it better in the small.** A clearer name, a missing test, one line of doc. Not a rewrite nobody asked for.
+9. **Never leave the tree broken.** Commit at green, so a failure has one obvious cause.
+10. **Say what you did not do.** Untested, unreachable, needs a decision, needs a key. An honest gap is worth more than a confident guess.
+11. **Own the mistake in one line.** "That was wrong, here is the fix." No cover story, no blame, no re-litigating.
 
 ## Signs a change only looks right
 
